@@ -11,8 +11,8 @@ github.com/KyleBanks/depth
 # github.com/STARRY-S/zip v0.1.0
 ## explicit; go 1.21.3
 github.com/STARRY-S/zip
-# github.com/andybalholm/brotli v1.1.1
-## explicit; go 1.13
+# github.com/andybalholm/brotli v1.2.7
+## explicit; go 1.22
 github.com/andybalholm/brotli
 github.com/andybalholm/brotli/matchfinder
 # github.com/aws/aws-sdk-go-v2 v1.48.1
