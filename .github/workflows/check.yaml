@@ -42,7 +42,7 @@ jobs:
       - name: go.mod
         run: go mod tidy && git diff --exit-code
       - name: golangci-lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           version: v2.11.3
           skip-cache: true
